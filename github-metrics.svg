@@ -219,14 +219,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="112.46223660506813" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="112.46223660506813" y="0" width="84.8749837167609" height="8" fill="#555555"/>
-                    <rect mask="url(#languages-bar)" x="197.33722032182902" y="0" width="71.21349196698351" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="268.5507122888125" y="0" width="51.35356103968951" height="8" fill="#02f88c"/>
-                    <rect mask="url(#languages-bar)" x="319.90427332850203" y="0" width="47.011916587067745" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="366.9161899155698" y="0" width="39.36617401504095" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="406.28236393061076" y="0" width="36.97393150901362" height="8" fill="#DA5B0B"/>
-                    <rect mask="url(#languages-bar)" x="443.25629543962435" y="0" width="16.74370456037565" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="109.41852871020465" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="109.41852871020465" y="0" width="82.57790457434348" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="191.99643328454815" y="0" width="69.2861510722628" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="261.2825843568109" y="0" width="50.84248898960673" height="8" fill="#DA5B0B"/>
+                    <rect mask="url(#languages-bar)" x="312.12507334641765" y="0" width="49.9637145998152" height="8" fill="#02f88c"/>
+                    <rect mask="url(#languages-bar)" x="362.08878794623286" y="0" width="45.73957356786202" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="407.82836151409487" y="0" width="38.30075740714513" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="446.12911892124" y="0" width="13.870881078760002" height="8" fill="#663399"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -249,6 +249,12 @@
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                            <path fill="#DA5B0B" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                        </svg>
+                        Jupyter Notebook
+                    </div>
+                    <div class="field center no-wrap language">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                             <path fill="#02f88c" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
                         Ada
@@ -267,15 +273,9 @@
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                            <path fill="#DA5B0B" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                            <path fill="#663399" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
-                        Jupyter Notebook
-                    </div>
-                    <div class="field center no-wrap language">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                            <path fill="#3572A5" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                        </svg>
-                        Python
+                        CSS
                     </div>
                 </div>
             </section>
@@ -1306,7 +1306,7 @@
             </section>
             <footer>
                 <span>These metrics do not include all private contributions</span>
-                <span>Last updated 19 Dec 2026, 16:16:59 (timezone Europe/Madrid) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 19 Dec 2026, 20:27:44 (timezone Europe/Madrid) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
