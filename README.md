@@ -4,7 +4,7 @@
 
 <div align="center">
 
-**I love implementing algorithms based on articles and standards, and evaluating whether they work.**
+**I love low-level stuff, building things i need & implementing algorithms based on articles and standards, and evaluating whether they work.**
 
 ![Granada](https://img.shields.io/badge/Granada-Spain-a18b78?style=flat-square&labelColor=2b2623&logo=googlemaps&logoColor=e3deda)
 ![Máster](https://img.shields.io/badge/MU_Tecnologías_del_Lenguaje-UNED-a18b78?style=flat-square&labelColor=2b2623)
