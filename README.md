@@ -14,7 +14,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-profile-a18b78?style=for-the-badge&labelColor=2b2623&logo=linkedin&logoColor=e3deda)](https://www.linkedin.com/in/TU_USUARIO)
  </div>
 
-## ~/stats
 <!-- GitHub Profile Summary Cards -->
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=filipondios&theme=dark&animation=sequence&name=filipondios)
 ![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=filipondios&theme=dark&animation=sequence)
