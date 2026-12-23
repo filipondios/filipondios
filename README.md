@@ -11,7 +11,7 @@
 ![Idiomas](https://img.shields.io/badge/ES_native_-_EN-a18b78?style=flat-square&labelColor=2b2623&logo=googletranslate&logoColor=e3deda)
  
 [![Email](https://img.shields.io/badge/Email-contact-a18b78?style=for-the-badge&labelColor=2b2623&logo=gmail&logoColor=e3deda)](mailto:n7kg9lc1y@mozmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-profile-a18b78?style=for-the-badge&labelColor=2b2623&logo=linkedin&logoColor=e3deda)](https://www.linkedin.com/in/TU_USUARIO)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-profile-a18b78?style=for-the-badge&labelColor=2b2623&logo=linkedin&logoColor=e3deda)](https://www.linkedin.com/in/daniel-perez-valverde)
  </div>
 
 <!-- GitHub Profile Summary Cards -->
